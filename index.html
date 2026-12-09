@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Role of Artificial Organs in Reducing the Need for Animal Testing</title>
+
     <style>
       body {
         margin: 0;
@@ -110,6 +111,32 @@
         margin-left: 10%;
       }
 
+      .intro-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .intro-table td {
+        width: 50%;
+        padding: 10px;
+        vertical-align: middle;
+      }
+
+      .intro-table p {
+        margin: 0;
+      }
+
+      .intro-image {
+        width: 180px;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin-left: auto;
+        border: 2px solid #c9d8df;
+        padding: 5px;
+        background-color: #ffffff;
+      }
+
       footer {
         padding: 16px;
         color: #ffffff;
@@ -130,9 +157,22 @@
         .indented {
           margin-left: 0;
         }
+
+        .intro-table,
+        .intro-table tr,
+        .intro-table td {
+          display: block;
+          width: 100%;
+        }
+
+        .intro-image {
+          margin: 10px auto 0;
+          width: 180px;
+        }
       }
     </style>
   </head>
+
   <body>
     <img class="banner" src="WebBanner2026.png" alt="Course banner">
 
@@ -153,11 +193,29 @@
 
         <section>
           <h2>Introduction</h2>
-          <p>Use this section to introduce artificial organs and explain the context of your article. Add your own research and citations where needed.</p>
+
+          <table class="intro-table">
+            <tr>
+              <td>
+                <p>Use this section to introduce artificial organs and explain the context of your article. Add your own research and citations where needed.</p>
+              </td>
+              <td>
+                <img
+                  class="intro-image"
+                  src="find-peer-review.jpg"
+                  alt="Description of the image"
+                >
+              </td>
+            </tr>
+          </table>
         </section>
 
         <figure>
-          <img class="article-image" src="article-image-1.jpg" alt="Add a description of the first article image">
+          <img
+            class="article-image"
+            src="article-image-1.jpg"
+            alt="Add a description of the first article image"
+          >
           <figcaption>Figure 1. Add a caption describing the first image and its source.</figcaption>
         </figure>
 
@@ -167,7 +225,11 @@
         </section>
 
         <figure>
-          <img class="article-image" src="article-image-2.jpg" alt="Add a description of the second article image">
+          <img
+            class="article-image"
+            src="article-image-2.jpg"
+            alt="Add a description of the second article image"
+          >
           <figcaption>Figure 2. Add a caption describing the second image and its source.</figcaption>
         </figure>
 
@@ -175,11 +237,20 @@
           <h2>Key points</h2>
           <table class="key-points">
             <thead>
-              <tr><th>Topic</th><th>Your notes</th></tr>
+              <tr>
+                <th>Topic</th>
+                <th>Your notes</th>
+              </tr>
             </thead>
             <tbody>
-              <tr><td>Potential benefit</td><td>Add a point supported by your research.</td></tr>
-              <tr><td>Consideration</td><td>Add a limitation or issue supported by your research.</td></tr>
+              <tr>
+                <td>Potential benefit</td>
+                <td>Add a point supported by your research.</td>
+              </tr>
+              <tr>
+                <td>Consideration</td>
+                <td>Add a limitation or issue supported by your research.</td>
+              </tr>
             </tbody>
           </table>
         </section>
