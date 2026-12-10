@@ -90,6 +90,26 @@
         margin-left: 10%;
       }
 
+      .table-of-contents {
+        margin: 20px 0;
+        padding: 16px 20px;
+        background-color: #f3f8fa;
+        border: 1px solid #c9d8df;
+        border-radius: 6px;
+      }
+
+      .table-of-contents ul {
+        margin-bottom: 0;
+      }
+
+      a {
+        color: #17677b;
+      }
+
+      a:hover {
+        color: #174a5b;
+      }
+
       .page-tools {
         margin-top: 24px;
         padding: 16px;
@@ -150,11 +170,22 @@
     </header>
 
     <main>
+      <nav class="table-of-contents" aria-label="Table of contents">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#abstract">Abstract</a></li>
+          <li><a href="#introduction-in-text">Introduction</a></li>
+          <li><a href="#analysis-in-text">Discussion</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+          <li><a href="#references">References</a></li>
+        </ul>
+      </nav>
+
       <article>
         <h2 class="article-title">The Role of Artificial Organs in Reducing the Need for Animal Testing</h2>
         <p class="byline">Conference paper</p>
 
-        <section>
+        <section id="abstract">
           <h2>Abstract</h2>
           <p class="indented">Animal testing raises ethical concerns because of the potentially harmful effects of tested drugs on animals. Artificial organ models provide an alternative by allowing research to be conducted without using living animals, potentially improving the reliability of the results. This article discusses how synthetic organs are made using organoids and organ chips and explores their limitations.</p>
         </section>
@@ -162,8 +193,8 @@
         <section id="introduction-in-text">
           <h2>Introduction</h2>
           <p>Animal testing primarily involves the use of small living animals, such as mice and rats, to investigate biological processes and assess potential treatments. It is used in part to reduce risks to human participants. However, ethical concerns and physiological differences between animals and humans have prompted questions about the use of animal testing and its effectiveness in scientific research.</p>
-          <p>Understanding Animal Research (2024) reports 2.3 million recorded animal procedures, of which 4.7% were classified as severe and resulted in non-recovery. Marshall et al. (2023) state that the failure rate for translating drugs tested in animals into human treatments remains above 92%. These figures raise questions about the reliability of animal testing and support the investigation of modern complementary methods.</p>
-          <p>One developing approach uses artificial organ models, including organoids and organ-on-a-chip systems (Park, Georgescu and Huh, 2019). These models aim to replicate the structures and functions of human organs, potentially allowing researchers to study responses to treatments in a more human-relevant way while reducing the need to use live animals.</p>
+          <p><a href="#ref-uar">Understanding Animal Research (2024)</a> reports 2.3 million recorded animal procedures, of which 4.7% were classified as severe and resulted in non-recovery. <a href="#ref-marshall">Marshall et al. (2023)</a> state that the failure rate for translating drugs tested in animals into human treatments remains above 92%. These figures raise questions about the reliability of animal testing and support the investigation of modern complementary methods.</p>
+          <p>One developing approach uses artificial organ models, including organoids and organ-on-a-chip systems (<a href="#ref-park-2019">Park, Georgescu and Huh, 2019</a>). These models aim to replicate the structures and functions of human organs, potentially allowing researchers to study responses to treatments in a more human-relevant way while reducing the need to use live animals.</p>
           <p>This paper will discuss the implications of artificial organ models, their contributions to biomedical research, and their potential to reduce ethical concerns associated with animal testing.</p>
         </section>
 
@@ -174,15 +205,15 @@
             alt="Peer-reviewed article"
             width="600"
           >
-          <figcaption>Animal research procedures carried out in Great Britain in 2023. Source: Understanding Animal Research (2024).</figcaption>
+          <figcaption>Animal research procedures carried out in Great Britain in 2023. Source: <a href="#ref-uar">Understanding Animal Research (2024)</a>.</figcaption>
         </figure>
 
         <section id="analysis-in-text">
           <h2>Discussion</h2>
-          <p>Creating accurate artificial organ models is challenging because researchers need to reproduce both an organ’s biological structure and the environment around it. Park et al. (2024) explain that organoids are grown from stem cells, which can specialise into cell types found in particular organs. Organoids reproduce some features of real organs, but typically model only part of an organ rather than a complete one. Organ-on-a-chip systems can provide a controlled environment that imitates some conditions experienced by cells in the body.</p>
-          <p>Animal testing is commonly used to study how animals respond to drugs or vaccines before these substances are considered for human use. However, differences between animal and human biology can limit how accurately animal studies predict human responses. Organoids and organ-on-a-chip systems offer a way to test substances using human-derived models. For example, Park et al. (2024) discuss the use of liver organoids to investigate drug-induced liver toxicity. Such models could help researchers identify potentially harmful effects and reduce the need for some animal experiments. Georgescu and Huh (2019) also describe research using a liver-organoid-on-a-chip system to improve the detection of drug-induced liver toxicity.</p>
-          <p>These methods also have important limitations. Park et al. (2024) identify challenges that can include the absence of blood-vessel networks in some organoids, limited cell diversity, and difficulty reproducing interactions between different organs. As a result, some complex organ structures and whole-body processes remain difficult to model. Animal studies may therefore continue to be used in areas where current artificial models cannot yet represent the biological systems being investigated. Further development and validation are needed before these models can replace animal testing more broadly.</p>
-          <p>Ingber (2022) discusses advances in stem cell technology involving pluripotent stem cells, which can specialise into a wider variety of human cell types. This could support personalised medicine, in which researchers test how a patient’s cells respond to different treatments before determining the most suitable approach. Pluripotent stem cells can be produced by reprogramming a patient’s own cells into the cell types required for testing.</p>
+          <p>Creating accurate artificial organ models is challenging because researchers need to reproduce both an organ’s biological structure and the environment around it. <a href="#ref-park-2024">Park et al. (2024)</a> explain that organoids are grown from stem cells, which can specialise into cell types found in particular organs. Organoids reproduce some features of real organs, but typically model only part of an organ rather than a complete one. Organ-on-a-chip systems can provide a controlled environment that imitates some conditions experienced by cells in the body.</p>
+          <p>Animal testing is commonly used to study how animals respond to drugs or vaccines before these substances are considered for human use. However, differences between animal and human biology can limit how accurately animal studies predict human responses. Organoids and organ-on-a-chip systems offer a way to test substances using human-derived models. For example, <a href="#ref-park-2024">Park et al. (2024)</a> discuss the use of liver organoids to investigate drug-induced liver toxicity. Such models could help researchers identify potentially harmful effects and reduce the need for some animal experiments. <a href="#ref-park-2019">Georgescu and Huh (2019)</a> also describe research using a liver-organoid-on-a-chip system to improve the detection of drug-induced liver toxicity.</p>
+          <p>These methods also have important limitations. <a href="#ref-park-2024">Park et al. (2024)</a> identify challenges that can include the absence of blood-vessel networks in some organoids, limited cell diversity, and difficulty reproducing interactions between different organs. As a result, some complex organ structures and whole-body processes remain difficult to model. Animal studies may therefore continue to be used in areas where current artificial models cannot yet represent the biological systems being investigated. Further development and validation are needed before these models can replace animal testing more broadly.</p>
+          <p><a href="#ref-ingber">Ingber (2022)</a> discusses advances in stem cell technology involving pluripotent stem cells, which can specialise into a wider variety of human cell types. This could support personalised medicine, in which researchers test how a patient’s cells respond to different treatments before determining the most suitable approach. Pluripotent stem cells can be produced by reprogramming a patient’s own cells into the cell types required for testing.</p>
         </section>
 
         <figure>
@@ -191,27 +222,27 @@
             src="pluripotent-image.jpeg"
             alt="Pluripotent stem cells and personalised medicine"
           >
-          <figcaption>Schematic of the kidney organoid-on-a-chip platform (adapted from Figure 17, Sakolish and Mahler, 2022).</figcaption>
+          <figcaption>Schematic of the kidney organoid-on-a-chip platform (adapted from Figure 17, <a href="#ref-sakolish">Sakolish and Mahler, 2022</a>).</figcaption>
         </figure>
 
-        <section>
+        <section id="conclusion">
           <h2>Conclusion</h2>
           <p>Artificial organs made from organoids and organ-on-a-chip systems have the potential to reduce the use of animal testing and improve research. Using artificial organs may also speed up research because they are easier to produce and examine. However, they cannot fully replace animal testing when complex conditions affect multiple parts of an organ or multiple interconnected systems. As stem cell technology improves, artificial organs may become more effective, allowing a greater proportion of animal testing to be replaced.</p>
         </section>
 
-        <section>
+        <section id="references">
           <h2>References</h2>
-          <p>Understanding Animal Research (2024) <em>Animal research statistics for Great Britain, 2023</em>. Available at: <a href="https://www.understandinganimalresearch.org.uk/news/2024/animal-research-statistics-for-great-britain-2023/" target="_blank" rel="noopener noreferrer">Animal research statistics for Great Britain, 2023</a> (Accessed: 9 December 2026).</p>
+          <p id="ref-uar">Understanding Animal Research (2024) <em>Animal research statistics for Great Britain, 2023</em>. Available at: <a href="https://www.understandinganimalresearch.org.uk/news/2024/animal-research-statistics-for-great-britain-2023/" target="_blank" rel="noopener noreferrer">Animal research statistics for Great Britain, 2023</a> (Accessed: 9 December 2026).</p>
 
-          <p>Park, S.E., Georgescu, A. and Huh, D. (2019) 'Organoids-on-a-chip', <em>Science</em>, 364(6444), pp. 960–965. Available at: <a href="https://doi.org/10.1126/science.aaw7894" target="_blank" rel="noopener noreferrer">https://doi.org/10.1126/science.aaw7894</a> (Accessed: 9 December 2026).</p>
+          <p id="ref-park-2019">Park, S.E., Georgescu, A. and Huh, D. (2019) 'Organoids-on-a-chip', <em>Science</em>, 364(6444), pp. 960–965. Available at: <a href="https://doi.org/10.1126/science.aaw7894" target="_blank" rel="noopener noreferrer">https://doi.org/10.1126/science.aaw7894</a> (Accessed: 9 December 2026).</p>
 
-          <p>Park, G., Rim, Y.A., Sohn, Y., Nam, Y. and Ju, J.H. (2024) 'Replacing Animal Testing with Stem Cell-Organoids: Advantages and Limitations', <em>Stem Cell Reviews and Reports</em>, 20(6), pp. 1375–1386. Available at: <a href="https://doi.org/10.1007/s12015-024-10723-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s12015-024-10723-5</a>.</p>
+          <p id="ref-park-2024">Park, G., Rim, Y.A., Sohn, Y., Nam, Y. and Ju, J.H. (2024) 'Replacing Animal Testing with Stem Cell-Organoids: Advantages and Limitations', <em>Stem Cell Reviews and Reports</em>, 20(6), pp. 1375–1386. Available at: <a href="https://doi.org/10.1007/s12015-024-10723-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s12015-024-10723-5</a>.</p>
 
-          <p>Ingber, D.E. (2022) 'Human organs-on-chips for disease modelling, drug development and personalised medicine', <em>Nature Reviews Genetics</em>, 23, pp. 467–491. Available at: <a href="https://doi.org/10.1038/s41576-022-00466-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41576-022-00466-9</a> (Accessed: 10 December 2026).</p>
+          <p id="ref-ingber">Ingber, D.E. (2022) 'Human organs-on-chips for disease modelling, drug development and personalised medicine', <em>Nature Reviews Genetics</em>, 23, pp. 467–491. Available at: <a href="https://doi.org/10.1038/s41576-022-00466-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41576-022-00466-9</a> (Accessed: 10 December 2026).</p>
 
-          <p>Marshall, L.J., Bailey, J., Cassotta, M., Herrmann, K. and Pistollato, F. (2023) 'Poor translatability of biomedical research using animals – a narrative review', <em>Alternatives to Laboratory Animals</em>, 51(2), pp. 102–135. Available at: <a href="https://doi.org/10.1177/02611929231157756" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/02611929231157756</a>.</p>
+          <p id="ref-marshall">Marshall, L.J., Bailey, J., Cassotta, M., Herrmann, K. and Pistollato, F. (2023) 'Poor translatability of biomedical research using animals – a narrative review', <em>Alternatives to Laboratory Animals</em>, 51(2), pp. 102–135. Available at: <a href="https://doi.org/10.1177/02611929231157756" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/02611929231157756</a>.</p>
 
-          <p>Sakolish, C. and Mahler, G.J. (2022) 'Biomedical applications of microfluidic devices: A review', <em>Biosensors</em>, 12(11), Article 1023. Available at: <a href="https://doi.org/10.3390/bios12111023" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/bios12111023</a>.</p>
+          <p id="ref-sakolish">Sakolish, C. and Mahler, G.J. (2022) 'Biomedical applications of microfluidic devices: A review', <em>Biosensors</em>, 12(11), Article 1023. Available at: <a href="https://doi.org/10.3390/bios12111023" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/bios12111023</a>.</p>
         </section>
       </article>
 
