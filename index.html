@@ -285,22 +285,15 @@
         }
       }
 
-      function countWords(sectionId) {
-        const section = document.getElementById(sectionId);
-        const text = Array.from(section.querySelectorAll('p'))
-          .map(paragraph => paragraph.textContent.trim())
-          .filter(Boolean)
-          .join(' ');
-
-        return text ? text.split(/\s+/).length : 0;
-      }
-
       function displayTotalWordCount() {
-        const total = countWords('introduction-in-text') + countWords('analysis-in-text');
-        document.getElementById('total-word-count').textContent = `Word count (Introduction and Discussion): ${total}`;
+        const article = document.querySelector('article');
+        const text = article.textContent.trim();
+        const total = text ? text.split(/\s+/).length : 0;
+
+        document.getElementById('total-word-count').textContent = `Total word count: ${total}`;
       }
 
-      // Load the timestamp and word count when the page is ready.
+      // Load the timestamp and full article word count when the page is ready.
       getLastUpdatedTime();
       displayTotalWordCount();
     </script>
