@@ -86,27 +86,6 @@
         text-align: center;
       }
 
-      .key-points {
-        width: 100%;
-        margin: 20px 0;
-        border-collapse: collapse;
-      }
-
-      .key-points th,
-      .key-points td {
-        border: 1px solid #b7cbd3;
-        padding: 10px;
-        text-align: left;
-      }
-
-      .key-points th {
-        background-color: #dcecf0;
-      }
-
-      .key-points tr:nth-child(even) {
-        background-color: #f3f8fa;
-      }
-
       .indented {
         margin-left: 10%;
       }
@@ -222,7 +201,17 @@
 
         <section>
           <h2>References</h2>
-          <p>Add the sources you used, following the referencing style required for your course.</p>
+          <p>Understanding Animal Research (2024) <em>Animal research statistics for Great Britain, 2023</em>. Available at: <a href="https://www.understandinganimalresearch.org.uk/news/2024/animal-research-statistics-for-great-britain-2023/" target="_blank" rel="noopener noreferrer">Animal research statistics for Great Britain, 2023</a> (Accessed: 9 December 2026).</p>
+
+          <p>Park, S.E., Georgescu, A. and Huh, D. (2019) 'Organoids-on-a-chip', <em>Science</em>, 364(6444), pp. 960–965. Available at: <a href="https://doi.org/10.1126/science.aaw7894" target="_blank" rel="noopener noreferrer">https://doi.org/10.1126/science.aaw7894</a> (Accessed: 9 December 2026).</p>
+
+          <p>Park, G., Rim, Y.A., Sohn, Y., Nam, Y. and Ju, J.H. (2024) 'Replacing Animal Testing with Stem Cell-Organoids: Advantages and Limitations', <em>Stem Cell Reviews and Reports</em>, 20(6), pp. 1375–1386. Available at: <a href="https://doi.org/10.1007/s12015-024-10723-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s12015-024-10723-5</a>.</p>
+
+          <p>Ingber, D.E. (2022) 'Human organs-on-chips for disease modelling, drug development and personalised medicine', <em>Nature Reviews Genetics</em>, 23, pp. 467–491. Available at: <a href="https://doi.org/10.1038/s41576-022-00466-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41576-022-00466-9</a> (Accessed: 10 December 2026).</p>
+
+          <p>Marshall, L.J., Bailey, J., Cassotta, M., Herrmann, K. and Pistollato, F. (2023) 'Poor translatability of biomedical research using animals – a narrative review', <em>Alternatives to Laboratory Animals</em>, 51(2), pp. 102–135. Available at: <a href="https://doi.org/10.1177/02611929231157756" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/02611929231157756</a>.</p>
+
+          <p>Sakolish, C. and Mahler, G.J. (2022) 'Biomedical applications of microfluidic devices: A review', <em>Biosensors</em>, 12(11), Article 1023. Available at: <a href="https://doi.org/10.3390/bios12111023" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/bios12111023</a>.</p>
         </section>
       </article>
 
@@ -240,7 +229,6 @@
         const output = document.getElementById('last-updated');
         output.textContent = 'Checking GitHub for the latest update...';
 
-        // Look up the latest commit that changed this file in this repository.
         const url = 'https://api.github.com/repos/DC6976862/DC6976862/commits?path=index.html&per_page=1';
 
         try {
@@ -274,7 +262,6 @@
         document.getElementById('total-word-count').textContent = `Total word count: ${total}`;
       }
 
-      // Load the timestamp and full article word count when the page is ready.
       getLastUpdatedTime();
       displayTotalWordCount();
     </script>
