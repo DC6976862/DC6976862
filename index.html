@@ -90,6 +90,33 @@
         margin-left: 10%;
       }
 
+      .table-of-contents {
+        margin: 0 0 24px;
+      }
+
+      .page-tools {
+        margin-top: 24px;
+        text-align: center;
+      }
+
+      .page-tools p {
+        margin: 6px 0;
+      }
+
+      .page-tools button {
+        margin: 10px auto;
+        padding: 8px 16px;
+        color: #ffffff;
+        background-color: #174a5b;
+        border: 0;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .page-tools button:hover {
+        background-color: #226477;
+      }
+
       a {
         color: #17677b;
       }
@@ -131,6 +158,17 @@
     </header>
 
     <main>
+      <nav class="table-of-contents" aria-label="Table of contents">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#abstract">Abstract</a></li>
+          <li><a href="#introduction-in-text">Introduction</a></li>
+          <li><a href="#analysis-in-text">Discussion</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+          <li><a href="#references">References</a></li>
+        </ul>
+      </nav>
+
       <article>
         <h2 class="article-title">The Role of Artificial Organs in Reducing the Need for Animal Testing</h2>
         <p class="byline">Conference paper</p>
@@ -195,8 +233,56 @@
           <p id="ref-sakolish">Sakolish, C. and Mahler, G.J. (2022) 'Biomedical applications of microfluidic devices: A review', <em>Biosensors</em>, 12(11), Article 1023. Available at: <a href="https://doi.org/10.3390/bios12111023" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/bios12111023</a>.</p>
         </section>
       </article>
+
+      <section class="page-tools" aria-label="Page information">
+        <p id="last-updated" aria-live="polite">Loading last update time...</p>
+        <button type="button" onclick="getLastUpdatedTime()">Verify last modified time</button>
+        <p id="total-word-count" aria-live="polite">Calculating word count...</p>
+      </section>
     </main>
 
     <footer>ENG0018 Computer Laboratory 2026/27</footer>
+
+    <script>
+      async function getLastUpdatedTime() {
+        const output = document.getElementById('last-updated');
+        output.textContent = 'Checking GitHub for the latest update...';
+
+        const url = 'https://api.github.com/repos/DC6976862/DC6976862/commits?path=index.html&per_page=1';
+
+        try {
+          const response = await fetch(url, {
+            headers: { Accept: 'application/vnd.github+json' }
+          });
+
+          if (!response.ok) {
+            throw new Error(`GitHub API returned ${response.status}`);
+          }
+
+          const commits = await response.json();
+          if (!commits.length) {
+            output.textContent = 'No commits found for index.html.';
+            return;
+          }
+
+          const commitDate = new Date(commits[0].commit.committer.date);
+          output.textContent = `Last modified: ${commitDate.toLocaleString()}`;
+        } catch (error) {
+          console.error('Unable to fetch the last modified time:', error);
+          output.textContent = 'Could not load the last modified time from GitHub. Please try again later.';
+        }
+      }
+
+      function displayTotalWordCount() {
+        const article = document.querySelector('article');
+        const text = article.textContent.trim();
+        const total = text ? text.split(/\s+/).length : 0;
+
+        document.getElementById('total-word-count').textContent = `Total word count: ${total}`;
+      }
+
+      getLastUpdatedTime();
+      displayTotalWordCount();
+    </script>
   </body>
 </html>
